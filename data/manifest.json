@@ -1,6 +1,6 @@
 {
 "mercado":"chile",
-"actualizado":"2026-12-04T20:42:29+00:00",
+"actualizado":"2026-12-04T23:47:06+00:00",
 "series":[
 {"ticker":"AGUAS-A.SN","nombre":"Aguas Andinas A","categoria":"accion","moneda":"CLP","sector":"Utilities","archivo":"prices/AGUAS-A.SN.json","primer_dato":"2011-12-05","ultimo_dato":"2026-12-04","n":3729,"ultimo":332.0,"error":null},
 {"ticker":"ANDINA-B.SN","nombre":"Embotelladora Andina B","categoria":"accion","moneda":"CLP","sector":"Consumo básico","archivo":"prices/ANDINA-B.SN.json","primer_dato":"2011-12-05","ultimo_dato":"2026-12-04","n":3727,"ultimo":4953.0,"error":null},
