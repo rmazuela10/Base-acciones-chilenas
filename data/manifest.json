@@ -1,6 +1,6 @@
 {
 "mercado":"chile",
-"actualizado":"2026-12-10T08:54:25+00:00",
+"actualizado":"2026-12-10T10:24:24+00:00",
 "series":[
 {"ticker":"AGUAS-A.SN","nombre":"Aguas Andinas A","categoria":"accion","moneda":"CLP","sector":"Utilities","archivo":"prices/AGUAS-A.SN.json","primer_dato":"2011-12-09","ultimo_dato":"2026-12-09","n":3728,"ultimo":325.899994,"error":null},
 {"ticker":"ANDINA-B.SN","nombre":"Embotelladora Andina B","categoria":"accion","moneda":"CLP","sector":"Consumo básico","archivo":"prices/ANDINA-B.SN.json","primer_dato":"2011-12-09","ultimo_dato":"2026-12-09","n":3726,"ultimo":4910.0,"error":null},
@@ -40,7 +40,7 @@
 {"ticker":"CFIETFCD.SN","nombre":"ETF Singular Chile Corta Duración","categoria":"etf","moneda":"CLP","sector":"Renta fija","archivo":"prices/CFIETFCD.SN.json","primer_dato":"2019-11-04","ultimo_dato":"2026-12-09","n":1613,"ultimo":1287.199951,"error":null},
 {"ticker":"CFISPETF.SN","nombre":"ETF Singular S&P 500","categoria":"etf","moneda":"CLP","sector":"EE.UU.","archivo":"prices/CFISPETF.SN.json","primer_dato":"2022-03-10","ultimo_dato":"2026-12-09","n":1149,"ultimo":1881.5,"error":null},
 {"ticker":"CFINASDAQ.SN","nombre":"ETF Singular Nasdaq 100","categoria":"etf","moneda":"CLP","sector":"EE.UU.","archivo":"prices/CFINASDAQ.SN.json","primer_dato":"2021-10-18","ultimo_dato":"2026-12-09","n":1251,"ultimo":2184.5,"error":null},
-{"ticker":"IVV.SN","nombre":"iShares Core S&P 500 (IVV)","categoria":"etf","moneda":"USD","sector":"EE.UU.","archivo":"prices/IVV.SN.json","primer_dato":"2011-12-22","ultimo_dato":"2026-12-07","n":2474,"ultimo":742.369995,"error":null},
+{"ticker":"IVV.SN","nombre":"iShares Core S&P 500 (IVV)","categoria":"etf","moneda":"USD","sector":"EE.UU.","archivo":"prices/IVV.SN.json","primer_dato":"2011-12-22","ultimo_dato":"2026-12-09","n":2475,"ultimo":733.130005,"error":null},
 {"ticker":"IVVCL.SN","nombre":"iShares Core S&P 500 (IVV, en CLP)","categoria":"etf","moneda":"CLP","sector":"EE.UU.","archivo":"prices/IVVCL.SN.json","primer_dato":"2015-07-22","ultimo_dato":"2026-12-09","n":1532,"ultimo":744920.0,"error":null},
 {"ticker":"IVW.SN","nombre":"iShares S&P 500 Growth","categoria":"etf","moneda":"USD","sector":"EE.UU.","archivo":"prices/IVW.SN.json","primer_dato":"2011-12-09","ultimo_dato":"2026-11-02","n":599,"ultimo":137.949997,"error":null},
 {"ticker":"IVE.SN","nombre":"iShares S&P 500 Value","categoria":"etf","moneda":"USD","sector":"EE.UU.","archivo":"prices/IVE.SN.json","primer_dato":"2012-12-20","ultimo_dato":"2026-11-23","n":730,"ultimo":239.630005,"error":null},
@@ -52,7 +52,7 @@
 {"ticker":"EWZ.SN","nombre":"iShares MSCI Brazil","categoria":"etf","moneda":"USD","sector":"Emergentes y LatAm","archivo":"prices/EWZ.SN.json","primer_dato":"2011-12-12","ultimo_dato":"2026-07-07","n":634,"ultimo":34.650002,"error":null},
 {"ticker":"ILF.SN","nombre":"iShares Latin America 40","categoria":"etf","moneda":"USD","sector":"Emergentes y LatAm","archivo":"prices/ILF.SN.json","primer_dato":"2011-12-13","ultimo_dato":"2026-12-04","n":735,"ultimo":31.879999,"error":null},
 {"ticker":"ECH.SN","nombre":"iShares MSCI Chile","categoria":"etf","moneda":"USD","sector":"Chile","archivo":"prices/ECH.SN.json","primer_dato":"2012-02-10","ultimo_dato":"2026-11-16","n":310,"ultimo":36.48,"error":null},
-{"ticker":"IYW.SN","nombre":"iShares US Technology","categoria":"etf","moneda":"USD","sector":"EE.UU.","archivo":"prices/IYW.SN.json","primer_dato":"2012-01-12","ultimo_dato":"2026-12-07","n":1614,"ultimo":221.910004,"error":null},
+{"ticker":"IYW.SN","nombre":"iShares US Technology","categoria":"etf","moneda":"USD","sector":"EE.UU.","archivo":"prices/IYW.SN.json","primer_dato":"2012-01-12","ultimo_dato":"2026-12-09","n":1615,"ultimo":218.970001,"error":null},
 {"ticker":"IYF.SN","nombre":"iShares US Financials","categoria":"etf","moneda":"USD","sector":"EE.UU.","archivo":"prices/IYF.SN.json","primer_dato":"2011-12-12","ultimo_dato":"2026-09-15","n":1132,"ultimo":131.289993,"error":null},
 {"ticker":"LQD.SN","nombre":"iShares iBoxx USD Investment Grade","categoria":"etf","moneda":"USD","sector":"Renta fija","archivo":"prices/LQD.SN.json","primer_dato":"2011-12-09","ultimo_dato":"2026-11-26","n":1088,"ultimo":103.93,"error":null},
 {"ticker":"HYG.SN","nombre":"iShares iBoxx USD High Yield","categoria":"etf","moneda":"USD","sector":"Renta fija","archivo":"prices/HYG.SN.json","primer_dato":"2011-12-09","ultimo_dato":"2026-12-01","n":891,"ultimo":77.510002,"error":null},
