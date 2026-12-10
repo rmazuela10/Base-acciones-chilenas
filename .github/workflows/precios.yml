@@ -5,6 +5,7 @@ name: Actualizar precios
 # tramos largos: cada uno arranca una vez y repite la actualización cada 30 minutos dentro de la misma corrida, hasta su hora de fin.
 #   - 12:07 UTC -> hasta las 17:00 UTC
 #   - 17:07 UTC -> hasta las 21:45 UTC
+# El modo de cada corrida depende de la hora real en que arranca (ver el paso "Precios desde Yahoo Finance"), no del disparo.
 # Chile cambia de horario (UTC-3 en verano, UTC-4 en invierno): 12:07 a 21:45 UTC cubren la rueda en ambos. Si un tramo parte tarde, igual
 # trabaja hasta su hora de fin; si parte después de ella, hace una sola actualización.
 # Cada vuelta trae de Yahoo Finance solo el último valor del día (ajustado y sin ajustar) y reemplaza la fila de hoy: en cada serie hay
@@ -26,9 +27,11 @@ on:
 permissions:
   contents: write
 
+# Una sola corrida a la vez. Una corrida larga (o manual) nueva reemplaza a la que ya está en curso: así una corrida larga que quedó vieja
+# (GitHub las dispara con horas de atraso) no deja a las demás esperando. Las corridas de cierre no cancelan nada: esperan su turno.
 concurrency:
   group: precios
-  cancel-in-progress: false
+  cancel-in-progress: ${{ github.event_name == 'workflow_dispatch' || contains(fromJSON('["7 12 * * 1-5","7 17 * * 1-5"]'), github.event.schedule) }}
 
 jobs:
   precios:
@@ -61,7 +64,11 @@ jobs:
               echo "Sin cambios de precios"; git restore --staged data; return 0
             fi
             git commit -q -m "Precios $(TZ=America/Santiago date '+%F %H:%M')"
-            git pull --rebase -q || true
+            if ! git pull --rebase -q; then   # conflicto con otra corrida: se parte de lo publicado; la próxima vuelta vuelve a bajar el precio
+              git rebase --abort 2>/dev/null || true
+              git reset -q --hard origin/main
+              echo "Conflicto al integrar; se descarta esta vuelta"; return 0
+            fi
             git push || echo "No se pudo subir los cambios; se reintenta en la próxima vuelta"
           }
 
@@ -71,13 +78,17 @@ jobs:
             exit 0
           fi
 
-          case "$DISPARO" in
-            "7 12 * * 1-5") FIN="17:00" ;;
-            "7 17 * * 1-5") FIN="21:45" ;;
-            *) FIN="" ;;
-          esac
+          # El modo sale de la HORA REAL en que arranca la corrida, no de cuál disparo la pidió: GitHub atrasa los disparos por horas
+          # y una corrida larga que parte de madrugada nunca llegaría a su hora de término. De lunes a viernes entre las 12:00 y las
+          # 21:45 UTC (rueda en horario de verano e invierno) la corrida repite cada 30 minutos hasta las 17:00 o las 21:45 UTC;
+          # fuera de ese horario hace una sola actualización con revisión de días y dividendos.
+          HORA=$(date -u +%H%M); DIA=$(date -u +%u); FIN=""
+          if [ "$DIA" -le 5 ] && [ "$HORA" -ge 1200 ] && [ "$HORA" -lt 2145 ]; then
+            if [ "$HORA" -lt 1700 ]; then FIN="17:00"; else FIN="21:45"; fi
+          fi
+          echo "Disparo: '${DISPARO:-manual}' · hora UTC $HORA · fin de la corrida: ${FIN:-sin repetición}"
 
-          if [ -z "$FIN" ]; then          # corrida de después del cierre o manual: una sola vez, con revisión de días y dividendos
+          if [ -z "$FIN" ]; then
             python update_data.py || true
             guardar
             exit 0

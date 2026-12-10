@@ -13,6 +13,7 @@ MERCADO_DEFECTO = "chile"   # un manifest por mercado
 ANIOS_HISTORIA = 15         # la historia nunca se baja ni se guarda más atrás que esto
 SOLAPE_DIAS = 5             # días hacia atrás en la descarga incremental
 PAUSA = 0.4                 # pausa corta entre peticiones a Yahoo
+ESPERA_REINTENTO = 45       # segundos antes de reintentar los instrumentos con error
 
 
 def inicio_historia() -> str:
@@ -210,6 +211,23 @@ def main():
             ok += 1
         print(f"[{i}/{len(insts)}] {inst['ticker']}: " + (f"ERROR {fila['error']}" if fila["error"] else f"ok n={fila['n']} ultimo={fila['ultimo_dato']}"), flush=True)
         if inst.get("fuente") == "yahoo":
+            time.sleep(PAUSA)
+
+    if err:   # un solo reintento tras una pausa: los bloqueos pasajeros de Yahoo suelen durar segundos o pocos minutos
+        print(f"\nReintentando {len(err)} instrumento(s) con error en {ESPERA_REINTENTO} s…", flush=True)
+        time.sleep(ESPERA_REINTENTO)
+        pos = {f["ticker"]: k for k, f in enumerate(filas)}
+        por_ticker = {i["ticker"]: i for i in insts}
+        pendientes, err = err, []
+        for t, _ in pendientes:
+            inst = por_ticker[t]
+            fila = procesar_ultimo(inst) if args.ultimo else procesar(inst, args.completo, muestra)
+            filas[pos[t]] = fila
+            if fila["error"]:
+                err.append((t, fila["error"]))
+            else:
+                ok += 1
+            print(f"[reintento] {t}: " + (f"ERROR {fila['error']}" if fila["error"] else f"ok n={fila['n']} ultimo={fila['ultimo_dato']}"), flush=True)
             time.sleep(PAUSA)
 
     escribir_json(man_path, {"mercado": args.mercado,
