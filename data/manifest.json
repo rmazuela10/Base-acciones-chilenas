@@ -1,6 +1,6 @@
 {
 "mercado":"chile",
-"actualizado":"2026-12-11T05:47:29+00:00",
+"actualizado":"2026-12-11T08:27:05+00:00",
 "series":[
 {"ticker":"AGUAS-A.SN","nombre":"Aguas Andinas A","categoria":"accion","moneda":"CLP","sector":"Utilities","archivo":"prices/AGUAS-A.SN.json","primer_dato":"2011-12-12","ultimo_dato":"2026-12-10","n":3728,"ultimo":317.0,"error":null},
 {"ticker":"ANDINA-B.SN","nombre":"Embotelladora Andina B","categoria":"accion","moneda":"CLP","sector":"Consumo básico","archivo":"prices/ANDINA-B.SN.json","primer_dato":"2011-12-12","ultimo_dato":"2026-12-10","n":3726,"ultimo":4735.0,"error":null},
@@ -40,7 +40,7 @@
 {"ticker":"CFIETFCD.SN","nombre":"ETF Singular Chile Corta Duración","categoria":"etf","moneda":"CLP","sector":"Renta fija","archivo":"prices/CFIETFCD.SN.json","primer_dato":"2019-11-04","ultimo_dato":"2026-12-10","n":1614,"ultimo":1287.699951,"error":null},
 {"ticker":"CFISPETF.SN","nombre":"ETF Singular S&P 500","categoria":"etf","moneda":"CLP","sector":"EE.UU.","archivo":"prices/CFISPETF.SN.json","primer_dato":"2022-03-10","ultimo_dato":"2026-12-10","n":1150,"ultimo":1868.0,"error":null},
 {"ticker":"CFINASDAQ.SN","nombre":"ETF Singular Nasdaq 100","categoria":"etf","moneda":"CLP","sector":"EE.UU.","archivo":"prices/CFINASDAQ.SN.json","primer_dato":"2021-10-18","ultimo_dato":"2026-12-10","n":1252,"ultimo":2165.5,"error":null},
-{"ticker":"IVV.SN","nombre":"iShares Core S&P 500 (IVV)","categoria":"etf","moneda":"USD","sector":"EE.UU.","archivo":"prices/IVV.SN.json","primer_dato":"2011-12-22","ultimo_dato":"2026-12-07","n":2473,"ultimo":733.130005,"error":null},
+{"ticker":"IVV.SN","nombre":"iShares Core S&P 500 (IVV)","categoria":"etf","moneda":"USD","sector":"EE.UU.","archivo":"prices/IVV.SN.json","primer_dato":"2011-12-22","ultimo_dato":"2026-12-07","n":2474,"ultimo":733.130005,"error":null},
 {"ticker":"IVVCL.SN","nombre":"iShares Core S&P 500 (IVV, en CLP)","categoria":"etf","moneda":"CLP","sector":"EE.UU.","archivo":"prices/IVVCL.SN.json","primer_dato":"2015-07-22","ultimo_dato":"2026-12-09","n":1532,"ultimo":744920.0,"error":null},
 {"ticker":"IVW.SN","nombre":"iShares S&P 500 Growth","categoria":"etf","moneda":"USD","sector":"EE.UU.","archivo":"prices/IVW.SN.json","primer_dato":"2011-12-12","ultimo_dato":"2026-11-02","n":598,"ultimo":137.949997,"error":null},
 {"ticker":"IVE.SN","nombre":"iShares S&P 500 Value","categoria":"etf","moneda":"USD","sector":"EE.UU.","archivo":"prices/IVE.SN.json","primer_dato":"2012-12-20","ultimo_dato":"2026-11-23","n":730,"ultimo":239.630005,"error":null},
