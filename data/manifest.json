@@ -1,6 +1,6 @@
 {
 "mercado":"chile",
-"actualizado":"2026-12-18T20:10:00+00:00",
+"actualizado":"2026-12-18T20:40:00+00:00",
 "series":[
 {"ticker":"AGUAS-A.SN","nombre":"Aguas Andinas A","categoria":"accion","moneda":"CLP","sector":"Utilities","archivo":"prices/AGUAS-A.SN.json","primer_dato":"2011-12-19","ultimo_dato":"2026-12-18","n":3728,"ultimo":324.5,"error":null},
 {"ticker":"ANDINA-B.SN","nombre":"Embotelladora Andina B","categoria":"accion","moneda":"CLP","sector":"Consumo básico","archivo":"prices/ANDINA-B.SN.json","primer_dato":"2011-12-19","ultimo_dato":"2026-12-18","n":3726,"ultimo":4829.899902,"error":null},
@@ -37,9 +37,9 @@
 {"ticker":"BESALCO.SN","nombre":"Besalco","categoria":"accion","moneda":"CLP","sector":"Industrial","archivo":"prices/BESALCO.SN.json","primer_dato":"2011-12-19","ultimo_dato":"2026-12-17","n":3634,"ultimo":1220.199951,"error":null},
 {"ticker":"CFMITNIPSA.SN","nombre":"ETF It Now MSCI IPSA","categoria":"etf","moneda":"CLP","sector":"Chile","archivo":"prices/CFMITNIPSA.SN.json","primer_dato":"2024-11-11","ultimo_dato":"2026-12-18","n":522,"ultimo":4848.0,"error":null},
 {"ticker":"CFIETFCC.SN","nombre":"ETF Singular Chile Corporativo","categoria":"etf","moneda":"CLP","sector":"Renta fija","archivo":"prices/CFIETFCC.SN.json","primer_dato":"2019-01-25","ultimo_dato":"2026-12-18","n":1907,"ultimo":1554.900024,"error":null},
-{"ticker":"CFIETFCD.SN","nombre":"ETF Singular Chile Corta Duración","categoria":"etf","moneda":"CLP","sector":"Renta fija","archivo":"prices/CFIETFCD.SN.json","primer_dato":"2019-11-04","ultimo_dato":"2026-12-18","n":1620,"ultimo":1288.099976,"error":null},
-{"ticker":"CFISPETF.SN","nombre":"ETF Singular S&P 500","categoria":"etf","moneda":"CLP","sector":"EE.UU.","archivo":"prices/CFISPETF.SN.json","primer_dato":"2022-03-10","ultimo_dato":"2026-12-18","n":1156,"ultimo":1909.0,"error":null},
-{"ticker":"CFINASDAQ.SN","nombre":"ETF Singular Nasdaq 100","categoria":"etf","moneda":"CLP","sector":"EE.UU.","archivo":"prices/CFINASDAQ.SN.json","primer_dato":"2021-10-18","ultimo_dato":"2026-12-18","n":1258,"ultimo":2240.0,"error":null},
+{"ticker":"CFIETFCD.SN","nombre":"ETF Singular Chile Corta Duración","categoria":"etf","moneda":"CLP","sector":"Renta fija","archivo":"prices/CFIETFCD.SN.json","primer_dato":"2019-11-04","ultimo_dato":"2026-12-18","n":1620,"ultimo":1288.300049,"error":null},
+{"ticker":"CFISPETF.SN","nombre":"ETF Singular S&P 500","categoria":"etf","moneda":"CLP","sector":"EE.UU.","archivo":"prices/CFISPETF.SN.json","primer_dato":"2022-03-10","ultimo_dato":"2026-12-18","n":1156,"ultimo":1880.400024,"error":null},
+{"ticker":"CFINASDAQ.SN","nombre":"ETF Singular Nasdaq 100","categoria":"etf","moneda":"CLP","sector":"EE.UU.","archivo":"prices/CFINASDAQ.SN.json","primer_dato":"2021-10-18","ultimo_dato":"2026-12-18","n":1258,"ultimo":2238.399902,"error":null},
 {"ticker":"IVV.SN","nombre":"iShares Core S&P 500 (IVV)","categoria":"etf","moneda":"USD","sector":"EE.UU.","archivo":"prices/IVV.SN.json","primer_dato":"2011-12-22","ultimo_dato":"2026-12-15","n":2476,"ultimo":724.359985,"error":null},
 {"ticker":"IVVCL.SN","nombre":"iShares Core S&P 500 (IVV, en CLP)","categoria":"etf","moneda":"CLP","sector":"EE.UU.","archivo":"prices/IVVCL.SN.json","primer_dato":"2015-07-22","ultimo_dato":"2026-12-17","n":1534,"ultimo":703300.0,"error":null},
 {"ticker":"IVW.SN","nombre":"iShares S&P 500 Growth","categoria":"etf","moneda":"USD","sector":"EE.UU.","archivo":"prices/IVW.SN.json","primer_dato":"2012-01-09","ultimo_dato":"2026-12-15","n":599,"ultimo":137.949997,"error":null},
@@ -54,8 +54,8 @@
 {"ticker":"ECH.SN","nombre":"iShares MSCI Chile","categoria":"etf","moneda":"USD","sector":"Chile","archivo":"prices/ECH.SN.json","primer_dato":"2012-02-10","ultimo_dato":"2026-12-15","n":312,"ultimo":36.48,"error":null},
 {"ticker":"IYW.SN","nombre":"iShares US Technology","categoria":"etf","moneda":"USD","sector":"EE.UU.","archivo":"prices/IYW.SN.json","primer_dato":"2012-01-12","ultimo_dato":"2026-12-15","n":1616,"ultimo":214.289993,"error":null},
 {"ticker":"IYF.SN","nombre":"iShares US Financials","categoria":"etf","moneda":"USD","sector":"EE.UU.","archivo":"prices/IYF.SN.json","primer_dato":"2012-03-21","ultimo_dato":"2026-12-15","n":1133,"ultimo":131.289993,"error":null},
-{"ticker":"LQD.SN","nombre":"iShares iBoxx USD Investment Grade","categoria":"etf","moneda":"USD","sector":"Renta fija","archivo":"prices/LQD.SN.json","primer_dato":"2012-01-04","ultimo_dato":"2026-12-14","n":1087,"ultimo":103.209999,"error":null},
-{"ticker":"HYG.SN","nombre":"iShares iBoxx USD High Yield","categoria":"etf","moneda":"USD","sector":"Renta fija","archivo":"prices/HYG.SN.json","primer_dato":"2012-01-03","ultimo_dato":"2026-12-01","n":889,"ultimo":77.510002,"error":null},
+{"ticker":"LQD.SN","nombre":"iShares iBoxx USD Investment Grade","categoria":"etf","moneda":"USD","sector":"Renta fija","archivo":"prices/LQD.SN.json","primer_dato":"2012-01-04","ultimo_dato":"2026-12-17","n":1088,"ultimo":102.748604,"error":null},
+{"ticker":"HYG.SN","nombre":"iShares iBoxx USD High Yield","categoria":"etf","moneda":"USD","sector":"Renta fija","archivo":"prices/HYG.SN.json","primer_dato":"2012-01-03","ultimo_dato":"2026-12-17","n":890,"ultimo":77.0886,"error":null},
 {"ticker":"IAU.SN","nombre":"iShares Gold Trust","categoria":"etf","moneda":"USD","sector":"Commodities","archivo":"prices/IAU.SN.json","primer_dato":"2011-12-19","ultimo_dato":"2026-12-14","n":896,"ultimo":71.050003,"error":null},
 {"ticker":"CLP=X","nombre":"Dólar (pesos por US$)","categoria":"referencia","moneda":"CLP","sector":null,"archivo":"prices/CLP_X.json","primer_dato":"2011-12-19","ultimo_dato":"2026-12-18","n":3904,"ultimo":1009.049988,"error":null}
 ]
