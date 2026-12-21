@@ -1,6 +1,6 @@
 {
 "mercado":"chile",
-"actualizado":"2026-12-21T21:00:53+00:00",
+"actualizado":"2026-12-21T21:30:45+00:00",
 "series":[
 {"ticker":"AGUAS-A.SN","nombre":"Aguas Andinas A","categoria":"accion","moneda":"CLP","sector":"Utilities","archivo":"prices/AGUAS-A.SN.json","primer_dato":"2011-12-19","ultimo_dato":"2026-12-21","n":3730,"ultimo":318.0,"error":null},
 {"ticker":"ANDINA-B.SN","nombre":"Embotelladora Andina B","categoria":"accion","moneda":"CLP","sector":"Consumo básico","archivo":"prices/ANDINA-B.SN.json","primer_dato":"2011-12-19","ultimo_dato":"2026-12-21","n":3728,"ultimo":4725.0,"error":null},
@@ -57,6 +57,6 @@
 {"ticker":"LQD.SN","nombre":"iShares iBoxx USD Investment Grade","categoria":"etf","moneda":"USD","sector":"Renta fija","archivo":"prices/LQD.SN.json","primer_dato":"2012-01-04","ultimo_dato":"2026-12-14","n":1087,"ultimo":102.748604,"error":null},
 {"ticker":"HYG.SN","nombre":"iShares iBoxx USD High Yield","categoria":"etf","moneda":"USD","sector":"Renta fija","archivo":"prices/HYG.SN.json","primer_dato":"2012-01-03","ultimo_dato":"2026-12-14","n":890,"ultimo":77.0886,"error":null},
 {"ticker":"IAU.SN","nombre":"iShares Gold Trust","categoria":"etf","moneda":"USD","sector":"Commodities","archivo":"prices/IAU.SN.json","primer_dato":"2011-12-19","ultimo_dato":"2026-12-14","n":896,"ultimo":71.050003,"error":null},
-{"ticker":"CLP=X","nombre":"Dólar (pesos por US$)","categoria":"referencia","moneda":"CLP","sector":null,"archivo":"prices/CLP_X.json","primer_dato":"2011-12-19","ultimo_dato":"2026-12-21","n":3905,"ultimo":1004.429993,"error":null}
+{"ticker":"CLP=X","nombre":"Dólar (pesos por US$)","categoria":"referencia","moneda":"CLP","sector":null,"archivo":"prices/CLP_X.json","primer_dato":"2011-12-19","ultimo_dato":"2026-12-21","n":3905,"ultimo":1004.929993,"error":null}
 ]
 }
