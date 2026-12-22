@@ -1,6 +1,6 @@
 {
 "mercado":"chile",
-"actualizado":"2026-12-22T19:42:24+00:00",
+"actualizado":"2026-12-22T20:12:23+00:00",
 "series":[
 {"ticker":"AGUAS-A.SN","nombre":"Aguas Andinas A","categoria":"accion","moneda":"CLP","sector":"Utilities","archivo":"prices/AGUAS-A.SN.json","primer_dato":"2011-12-22","ultimo_dato":"2026-12-22","n":3728,"ultimo":312.0,"error":null},
 {"ticker":"ANDINA-B.SN","nombre":"Embotelladora Andina B","categoria":"accion","moneda":"CLP","sector":"Consumo básico","archivo":"prices/ANDINA-B.SN.json","primer_dato":"2011-12-22","ultimo_dato":"2026-12-22","n":3726,"ultimo":4725.0,"error":null},
@@ -24,7 +24,7 @@
 {"ticker":"ITAUCL.SN","nombre":"Banco Itaú Chile","categoria":"accion","moneda":"CLP","sector":"Financiero","archivo":"prices/ITAUCL.SN.json","primer_dato":"2011-12-22","ultimo_dato":"2026-12-22","n":3726,"ultimo":23800.0,"error":null},
 {"ticker":"LTM.SN","nombre":"LATAM Airlines","categoria":"accion","moneda":"CLP","sector":"Industrial","archivo":"prices/LTM.SN.json","primer_dato":"2011-12-22","ultimo_dato":"2026-12-22","n":3726,"ultimo":25.549999,"error":null},
 {"ticker":"MALLPLAZA.SN","nombre":"Plaza S.A.","categoria":"accion","moneda":"CLP","sector":"Inmobiliario","archivo":"prices/MALLPLAZA.SN.json","primer_dato":"2018-07-27","ultimo_dato":"2026-12-22","n":2087,"ultimo":3200.0,"error":null},
-{"ticker":"PARAUCO.SN","nombre":"Parque Arauco","categoria":"accion","moneda":"CLP","sector":"Inmobiliario","archivo":"prices/PARAUCO.SN.json","primer_dato":"2011-12-22","ultimo_dato":"2026-12-22","n":3726,"ultimo":3496.0,"error":null},
+{"ticker":"PARAUCO.SN","nombre":"Parque Arauco","categoria":"accion","moneda":"CLP","sector":"Inmobiliario","archivo":"prices/PARAUCO.SN.json","primer_dato":"2011-12-22","ultimo_dato":"2026-12-22","n":3726,"ultimo":3520.0,"error":null},
 {"ticker":"QUINENCO.SN","nombre":"Quiñenco","categoria":"accion","moneda":"CLP","sector":"Industrial","archivo":"prices/QUINENCO.SN.json","primer_dato":"2011-12-22","ultimo_dato":"2026-12-22","n":3620,"ultimo":4800.0,"error":null},
 {"ticker":"RIPLEY.SN","nombre":"Ripley Corp","categoria":"accion","moneda":"CLP","sector":"Consumo discrecional","archivo":"prices/RIPLEY.SN.json","primer_dato":"2011-12-22","ultimo_dato":"2026-12-22","n":3728,"ultimo":423.0,"error":null},
 {"ticker":"SMU.SN","nombre":"SMU","categoria":"accion","moneda":"CLP","sector":"Consumo básico","archivo":"prices/SMU.SN.json","primer_dato":"2017-01-24","ultimo_dato":"2026-12-22","n":2454,"ultimo":108.949997,"error":null},
@@ -57,6 +57,6 @@
 {"ticker":"LQD.SN","nombre":"iShares iBoxx USD Investment Grade","categoria":"etf","moneda":"USD","sector":"Renta fija","archivo":"prices/LQD.SN.json","primer_dato":"2012-01-04","ultimo_dato":"2026-12-14","n":1088,"ultimo":102.748604,"error":null},
 {"ticker":"HYG.SN","nombre":"iShares iBoxx USD High Yield","categoria":"etf","moneda":"USD","sector":"Renta fija","archivo":"prices/HYG.SN.json","primer_dato":"2012-01-03","ultimo_dato":"2026-12-04","n":890,"ultimo":77.0886,"error":null},
 {"ticker":"IAU.SN","nombre":"iShares Gold Trust","categoria":"etf","moneda":"USD","sector":"Commodities","archivo":"prices/IAU.SN.json","primer_dato":"2012-01-03","ultimo_dato":"2026-12-14","n":895,"ultimo":71.050003,"error":null},
-{"ticker":"CLP=X","nombre":"Dólar (pesos por US$)","categoria":"referencia","moneda":"CLP","sector":null,"archivo":"prices/CLP_X.json","primer_dato":"2011-12-22","ultimo_dato":"2026-12-22","n":3903,"ultimo":1016.580017,"error":null}
+{"ticker":"CLP=X","nombre":"Dólar (pesos por US$)","categoria":"referencia","moneda":"CLP","sector":null,"archivo":"prices/CLP_X.json","primer_dato":"2011-12-22","ultimo_dato":"2026-12-22","n":3903,"ultimo":1016.599976,"error":null}
 ]
 }
