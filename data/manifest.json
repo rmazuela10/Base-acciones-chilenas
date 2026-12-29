@@ -1,6 +1,6 @@
 {
 "mercado":"chile",
-"actualizado":"2026-12-29T19:52:48+00:00",
+"actualizado":"2026-12-29T20:22:45+00:00",
 "series":[
 {"ticker":"AGUAS-A.SN","nombre":"Aguas Andinas A","categoria":"accion","moneda":"CLP","sector":"Utilities","archivo":"prices/AGUAS-A.SN.json","primer_dato":"2011-12-29","ultimo_dato":"2026-12-29","n":3725,"ultimo":320.0,"error":null},
 {"ticker":"ANDINA-B.SN","nombre":"Embotelladora Andina B","categoria":"accion","moneda":"CLP","sector":"Consumo básico","archivo":"prices/ANDINA-B.SN.json","primer_dato":"2011-12-29","ultimo_dato":"2026-12-29","n":3723,"ultimo":4840.0,"error":null},
@@ -28,10 +28,10 @@
 {"ticker":"QUINENCO.SN","nombre":"Quiñenco","categoria":"accion","moneda":"CLP","sector":"Industrial","archivo":"prices/QUINENCO.SN.json","primer_dato":"2011-12-29","ultimo_dato":"2026-12-29","n":3618,"ultimo":4642.0,"error":null},
 {"ticker":"RIPLEY.SN","nombre":"Ripley Corp","categoria":"accion","moneda":"CLP","sector":"Consumo discrecional","archivo":"prices/RIPLEY.SN.json","primer_dato":"2011-12-29","ultimo_dato":"2026-12-29","n":3724,"ultimo":415.0,"error":null},
 {"ticker":"SMU.SN","nombre":"SMU","categoria":"accion","moneda":"CLP","sector":"Consumo básico","archivo":"prices/SMU.SN.json","primer_dato":"2017-01-24","ultimo_dato":"2026-12-29","n":2456,"ultimo":102.900002,"error":null},
-{"ticker":"SONDA.SN","nombre":"Sonda","categoria":"accion","moneda":"CLP","sector":"Tecnología","archivo":"prices/SONDA.SN.json","primer_dato":"2011-12-29","ultimo_dato":"2026-12-29","n":3710,"ultimo":250.0,"error":null},
+{"ticker":"SONDA.SN","nombre":"Sonda","categoria":"accion","moneda":"CLP","sector":"Tecnología","archivo":"prices/SONDA.SN.json","primer_dato":"2011-12-29","ultimo_dato":"2026-12-29","n":3710,"ultimo":249.100006,"error":null},
 {"ticker":"SQM-B.SN","nombre":"SQM Serie B","categoria":"accion","moneda":"CLP","sector":"Materiales","archivo":"prices/SQM-B.SN.json","primer_dato":"2011-12-29","ultimo_dato":"2026-12-29","n":3725,"ultimo":48655.0,"error":null},
-{"ticker":"VAPORES.SN","nombre":"CSAV","categoria":"accion","moneda":"CLP","sector":"Industrial","archivo":"prices/VAPORES.SN.json","primer_dato":"2011-12-29","ultimo_dato":"2026-12-29","n":3725,"ultimo":47.98,"error":null},
-{"ticker":"ILC.SN","nombre":"Inversiones La Construcción","categoria":"accion","moneda":"CLP","sector":"Financiero","archivo":"prices/ILC.SN.json","primer_dato":"2012-07-20","ultimo_dato":"2026-12-29","n":3583,"ultimo":26670.0,"error":null},
+{"ticker":"VAPORES.SN","nombre":"CSAV","categoria":"accion","moneda":"CLP","sector":"Industrial","archivo":"prices/VAPORES.SN.json","primer_dato":"2011-12-29","ultimo_dato":"2026-12-29","n":3725,"ultimo":48.220001,"error":null},
+{"ticker":"ILC.SN","nombre":"Inversiones La Construcción","categoria":"accion","moneda":"CLP","sector":"Financiero","archivo":"prices/ILC.SN.json","primer_dato":"2012-07-20","ultimo_dato":"2026-12-29","n":3583,"ultimo":26671.0,"error":null},
 {"ticker":"SALFACORP.SN","nombre":"Salfacorp","categoria":"accion","moneda":"CLP","sector":"Industrial","archivo":"prices/SALFACORP.SN.json","primer_dato":"2011-12-29","ultimo_dato":"2026-12-29","n":3720,"ultimo":1040.0,"error":null},
 {"ticker":"PAMPA.SN","nombre":"Pampa Investments","categoria":"accion","moneda":"CLP","sector":"Materiales","archivo":"prices/PAMPA.SN.json","primer_dato":"2011-12-29","ultimo_dato":"2026-12-29","n":3400,"ultimo":7.46,"error":null},
 {"ticker":"BESALCO.SN","nombre":"Besalco","categoria":"accion","moneda":"CLP","sector":"Industrial","archivo":"prices/BESALCO.SN.json","primer_dato":"2011-12-29","ultimo_dato":"2026-12-28","n":3629,"ultimo":1220.0,"error":null},
@@ -57,6 +57,6 @@
 {"ticker":"LQD.SN","nombre":"iShares iBoxx USD Investment Grade","categoria":"etf","moneda":"USD","sector":"Renta fija","archivo":"prices/LQD.SN.json","primer_dato":"2012-01-04","ultimo_dato":"2026-12-21","n":1089,"ultimo":103.209999,"error":null},
 {"ticker":"HYG.SN","nombre":"iShares iBoxx USD High Yield","categoria":"etf","moneda":"USD","sector":"Renta fija","archivo":"prices/HYG.SN.json","primer_dato":"2012-01-03","ultimo_dato":"2026-12-21","n":889,"ultimo":76.160004,"error":null},
 {"ticker":"IAU.SN","nombre":"iShares Gold Trust","categoria":"etf","moneda":"USD","sector":"Commodities","archivo":"prices/IAU.SN.json","primer_dato":"2012-01-03","ultimo_dato":"2026-12-14","n":895,"ultimo":71.050003,"error":null},
-{"ticker":"CLP=X","nombre":"Dólar (pesos por US$)","categoria":"referencia","moneda":"CLP","sector":null,"archivo":"prices/CLP_X.json","primer_dato":"2011-12-29","ultimo_dato":"2026-12-29","n":3903,"ultimo":1025.630005,"error":null}
+{"ticker":"CLP=X","nombre":"Dólar (pesos por US$)","categoria":"referencia","moneda":"CLP","sector":null,"archivo":"prices/CLP_X.json","primer_dato":"2011-12-29","ultimo_dato":"2026-12-29","n":3903,"ultimo":1025.550049,"error":null}
 ]
 }
